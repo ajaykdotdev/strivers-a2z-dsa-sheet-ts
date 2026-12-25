@@ -14,18 +14,18 @@
    Sum them up, then find GCD.
    ============================================= */
 function gcdOfOddEvenSumsBrute(n: number): number {
-    let sumOdd = 0;
-    let sumEven = 0;
-    for (let i = 1; i <= n; i++) {
-        sumOdd += 2 * i - 1;
-        sumEven += 2 * i;
-    }
-    return gcd(sumOdd, sumEven);
+  let sumOdd = 0;
+  let sumEven = 0;
+  for (let i = 1; i <= n; i++) {
+    sumOdd += 2 * i - 1;
+    sumEven += 2 * i;
+  }
+  return gcd(sumOdd, sumEven);
 }
 
 function gcd(a: number, b: number): number {
-    if (a === 0) return b;
-    return gcd(b % a, a);
+  if (a === 0) return b;
+  return gcd(b % a, a);
 }
 
 /* =============================================
@@ -49,16 +49,16 @@ function gcd(a: number, b: number): number {
    So d = 1, meaning GCD(n, n+1) = 1
    ============================================= */
 function gcdOfOddEvenSums(n: number): number {
-    return n;
+  return n;
 }
 
 // Dry run:
 // n=4: sumOdd=16=4^2, sumEven=20=4*5, GCD(16,20)=4*GCD(4,5)=4*1=4
 // n=5: sumOdd=25=5^2, sumEven=30=5*6, GCD(25,30)=5*GCD(5,6)=5*1=5
 
-console.log(gcdOfOddEvenSums(4));   // 4
-console.log(gcdOfOddEvenSums(5));   // 5
-console.log(gcdOfOddEvenSumsBrute(4));  // 4
-console.log(gcdOfOddEvenSumsBrute(5));  // 5
+console.log(gcdOfOddEvenSums(4)); // 4
+console.log(gcdOfOddEvenSums(5)); // 5
+console.log(gcdOfOddEvenSumsBrute(4)); // 4
+console.log(gcdOfOddEvenSumsBrute(5)); // 5
 
 export {};

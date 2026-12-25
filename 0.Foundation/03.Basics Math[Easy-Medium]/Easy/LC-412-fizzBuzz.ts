@@ -8,22 +8,19 @@ Leetcode : https://leetcode.com/problems/fizz-buzz/description/
 */
 
 function fizzBuzz(n: number): string[] {
-    let answer: string[] = [];
-    for(let i: number = 1; i <= n; i++) {
-        if(i % 3 === 0 && i % 5 === 0) {
-            answer.push('FizzBuzz');
-        }
-        else if(i % 5 === 0) {
-            answer.push('Buzz');
-        }
-        else if(i % 3 === 0) {
-            answer.push('Fizz');
-        }
-        else {
-            answer.push(i.toString());
-        }
+  const answer: string[] = [];
+  for (let i: number = 1; i <= n; i++) {
+    if (i % 3 === 0 && i % 5 === 0) {
+      answer.push("FizzBuzz");
+    } else if (i % 5 === 0) {
+      answer.push("Buzz");
+    } else if (i % 3 === 0) {
+      answer.push("Fizz");
+    } else {
+      answer.push(i.toString());
     }
-    return answer;
+  }
+  return answer;
 }
 
-console.log(fizzBuzz(15))
+console.log(fizzBuzz(15));

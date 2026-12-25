@@ -142,22 +142,22 @@ function subarrayGCD(nums: number[], k: number): number {
 // ============================================================
 console.log("=== Example 1: nums = [9,3,1,2,6,3], k = 3 ===");
 console.log("Brute:    ", subarrayGCDBrute([9, 3, 1, 2, 6, 3], 3)); // Expected: 4
-console.log("Optimized:", subarrayGCD([9, 3, 1, 2, 6, 3], 3));     // Expected: 4
+console.log("Optimized:", subarrayGCD([9, 3, 1, 2, 6, 3], 3)); // Expected: 4
 
 console.log("\n=== Example 2: nums = [4], k = 7 ===");
-console.log("Brute:    ", subarrayGCDBrute([4], 7));               // Expected: 0
-console.log("Optimized:", subarrayGCD([4], 7));                   // Expected: 0
+console.log("Brute:    ", subarrayGCDBrute([4], 7)); // Expected: 0
+console.log("Optimized:", subarrayGCD([4], 7)); // Expected: 0
 
 console.log("\n=== Single element matching ===");
-console.log("Brute:    ", subarrayGCDBrute([5], 5));              // Expected: 1
-console.log("Optimized:", subarrayGCD([5], 5));                  // Expected: 1
+console.log("Brute:    ", subarrayGCDBrute([5], 5)); // Expected: 1
+console.log("Optimized:", subarrayGCD([5], 5)); // Expected: 1
 
 console.log("\n=== All divisible by k ===");
-console.log("Brute:    ", subarrayGCDBrute([6, 12, 18], 6));     // Expected: 3
-console.log("Optimized:", subarrayGCD([6, 12, 18], 6));          // Expected: 3
+console.log("Brute:    ", subarrayGCDBrute([6, 12, 18], 6)); // Expected: 3
+console.log("Optimized:", subarrayGCD([6, 12, 18], 6)); // Expected: 3
 
 console.log("\n=== No match ===");
-console.log("Brute:    ", subarrayGCDBrute([2, 4, 6], 5));       // Expected: 0
-console.log("Optimized:", subarrayGCD([2, 4, 6], 5));            // Expected: 0
+console.log("Brute:    ", subarrayGCDBrute([2, 4, 6], 5)); // Expected: 0
+console.log("Optimized:", subarrayGCD([2, 4, 6], 5)); // Expected: 0
 
 export {};

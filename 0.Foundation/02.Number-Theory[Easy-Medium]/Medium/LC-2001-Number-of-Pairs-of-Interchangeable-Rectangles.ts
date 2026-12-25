@@ -159,10 +159,34 @@ function interchangeableRectangles(rectangles: number[][]): number {
 // ============================================================
 // Testing
 // ============================================================
-console.log(interchangeableRectanglesBrute([[4, 8], [3, 6], [10, 20], [15, 30]])); // 6
-console.log(interchangeableRectanglesBrute([[4, 5], [7, 8]]));                      // 0
+console.log(
+  interchangeableRectanglesBrute([
+    [4, 8],
+    [3, 6],
+    [10, 20],
+    [15, 30],
+  ]),
+); // 6
+console.log(
+  interchangeableRectanglesBrute([
+    [4, 5],
+    [7, 8],
+  ]),
+); // 0
 
-console.log(interchangeableRectangles([[4, 8], [3, 6], [10, 20], [15, 30]]));       // 6
-console.log(interchangeableRectangles([[4, 5], [7, 8]]));                            // 0
+console.log(
+  interchangeableRectangles([
+    [4, 8],
+    [3, 6],
+    [10, 20],
+    [15, 30],
+  ]),
+); // 6
+console.log(
+  interchangeableRectangles([
+    [4, 5],
+    [7, 8],
+  ]),
+); // 0
 
 export {};

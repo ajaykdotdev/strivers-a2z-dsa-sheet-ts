@@ -16,32 +16,32 @@
    For each diagonal element, check if prime, track the max.
    ============================================= */
 function diagonalPrime(nums: number[][]): number {
-    const n = nums.length;
-    let maxPrime = 0;
+  const n = nums.length;
+  let maxPrime = 0;
 
-    for (let i = 0; i < n; i++) {
-        // Primary diagonal
-        const primary = nums[i][i];
-        if (isPrime(primary) && primary > maxPrime) {
-            maxPrime = primary;
-        }
-
-        // Secondary diagonal
-        const secondary = nums[i][n - 1 - i];
-        if (isPrime(secondary) && secondary > maxPrime) {
-            maxPrime = secondary;
-        }
+  for (let i = 0; i < n; i++) {
+    // Primary diagonal
+    const primary = nums[i][i];
+    if (isPrime(primary) && primary > maxPrime) {
+      maxPrime = primary;
     }
 
-    return maxPrime;
+    // Secondary diagonal
+    const secondary = nums[i][n - 1 - i];
+    if (isPrime(secondary) && secondary > maxPrime) {
+      maxPrime = secondary;
+    }
+  }
+
+  return maxPrime;
 }
 
 function isPrime(n: number): boolean {
-    if (n < 2) return false;
-    for (let i = 2; i * i <= n; i++) {
-        if (n % i === 0) return false;
-    }
-    return true;
+  if (n < 2) return false;
+  for (let i = 2; i * i <= n; i++) {
+    if (n % i === 0) return false;
+  }
+  return true;
 }
 
 // Dry run: nums = [[1,2,3],[5,17,7],[9,11,10]]
@@ -50,7 +50,19 @@ function isPrime(n: number): boolean {
 // i=2: primary=10 (not prime), secondary=9 (not prime)
 // Answer: 17
 
-console.log(diagonalPrime([[1,2,3],[5,6,7],[9,10,11]]));   // 11
-console.log(diagonalPrime([[1,2,3],[5,17,7],[9,11,10]]));   // 17
+console.log(
+  diagonalPrime([
+    [1, 2, 3],
+    [5, 6, 7],
+    [9, 10, 11],
+  ]),
+); // 11
+console.log(
+  diagonalPrime([
+    [1, 2, 3],
+    [5, 17, 7],
+    [9, 11, 10],
+  ]),
+); // 17
 
 export {};

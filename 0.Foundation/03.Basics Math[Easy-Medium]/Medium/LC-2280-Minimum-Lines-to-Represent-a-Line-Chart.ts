@@ -105,8 +105,37 @@ function minLines(stockPrices: number[][]): number {
 }
 
 // --- Test Cases ---
-console.log(minLines([[1, 7], [2, 6], [3, 5], [4, 4], [5, 4], [6, 3], [7, 2], [8, 1]])); // Expected: 3
-console.log(minLines([[3, 4], [1, 2], [7, 8], [2, 3]])); // Expected: 1
-console.log(minLines([[1, 1]]));                          // Expected: 0 (single point)
-console.log(minLines([[1, 1], [2, 2]]));                  // Expected: 1 (two points)
-console.log(minLines([[1, 1], [2, 5], [3, 2]]));          // Expected: 2 (every slope changes)
+console.log(
+  minLines([
+    [1, 7],
+    [2, 6],
+    [3, 5],
+    [4, 4],
+    [5, 4],
+    [6, 3],
+    [7, 2],
+    [8, 1],
+  ]),
+); // Expected: 3
+console.log(
+  minLines([
+    [3, 4],
+    [1, 2],
+    [7, 8],
+    [2, 3],
+  ]),
+); // Expected: 1
+console.log(minLines([[1, 1]])); // Expected: 0 (single point)
+console.log(
+  minLines([
+    [1, 1],
+    [2, 2],
+  ]),
+); // Expected: 1 (two points)
+console.log(
+  minLines([
+    [1, 1],
+    [2, 5],
+    [3, 2],
+  ]),
+); // Expected: 2 (every slope changes)

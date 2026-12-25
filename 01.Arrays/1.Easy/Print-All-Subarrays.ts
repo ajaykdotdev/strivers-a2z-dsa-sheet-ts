@@ -13,15 +13,15 @@
    k = loop from i to j to collect elements
    ============================================= */
 function printAllSubarrays(nums: number[]): void {
-    for (let i = 0; i < nums.length; i++) {
-        for (let j = i; j < nums.length; j++) {
-            const subarray: number[] = [];
-            for (let k = i; k <= j; k++) {
-                subarray.push(nums[k]);
-            }
-            console.log(subarray);
-        }
+  for (let i = 0; i < nums.length; i++) {
+    for (let j = i; j < nums.length; j++) {
+      const subarray: number[] = [];
+      for (let k = i; k <= j; k++) {
+        subarray.push(nums[k]);
+      }
+      console.log(subarray);
     }
+  }
 }
 
 /* =============================================
@@ -32,11 +32,11 @@ function printAllSubarrays(nums: number[]): void {
    slice(i, j+1) gives elements from index i to j (inclusive)
    ============================================= */
 function printAllSubarraysSlice(nums: number[]): void {
-    for (let i = 0; i < nums.length; i++) {
-        for (let j = i; j < nums.length; j++) {
-            console.log(nums.slice(i, j + 1));
-        }
+  for (let i = 0; i < nums.length; i++) {
+    for (let j = i; j < nums.length; j++) {
+      console.log(nums.slice(i, j + 1));
     }
+  }
 }
 
 /* =============================================
@@ -52,8 +52,8 @@ function printAllSubarraysSlice(nums: number[]): void {
    ============================================= */
 
 const nums = [1, 3, 4, 5, 6, 7];
-console.log(`Total subarrays: ${nums.length * (nums.length + 1) / 2}`);
-console.log('\n--- Approach 1: Three loops ---');
+console.log(`Total subarrays: ${(nums.length * (nums.length + 1)) / 2}`);
+console.log("\n--- Approach 1: Three loops ---");
 printAllSubarrays(nums);
-console.log('\n--- Approach 2: Slice ---');
+console.log("\n--- Approach 2: Slice ---");
 printAllSubarraysSlice(nums);

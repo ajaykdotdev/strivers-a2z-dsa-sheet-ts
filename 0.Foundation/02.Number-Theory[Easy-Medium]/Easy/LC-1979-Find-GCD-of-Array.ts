@@ -13,18 +13,18 @@
    SC: O(log(min)) - recursive call stack for GCD (can be O(1) with iterative)
    ============================================= */
 function findGCD(nums: number[]): number {
-    let min = nums[0];
-    let max = nums[0];
-    for (const n of nums) {
-        if (n < min) min = n;
-        if (n > max) max = n;
-    }
-    return gcd(min, max);
+  let min = nums[0];
+  let max = nums[0];
+  for (const n of nums) {
+    if (n < min) min = n;
+    if (n > max) max = n;
+  }
+  return gcd(min, max);
 }
 
 function gcd(a: number, b: number): number {
-    if (a === 0) return b;
-    return gcd(b % a, a);
+  if (a === 0) return b;
+  return gcd(b % a, a);
 }
 
 /* =============================================
@@ -34,18 +34,18 @@ function gcd(a: number, b: number): number {
    SC: O(log(min))
    ============================================= */
 function findGCDOfAll(nums: number[]): number {
-    let result = 0;
-    for (const n of nums) {
-        result = gcd(result, n);
-    }
-    return result;
+  let result = 0;
+  for (const n of nums) {
+    result = gcd(result, n);
+  }
+  return result;
 }
 
 /* =============================================
    Test Cases
    ============================================= */
-console.log(findGCD([2, 5, 6, 9, 10]));  // 2
-console.log(findGCD([7, 5, 6, 8, 3]));   // 1
-console.log(findGCD([3, 3]));             // 3
+console.log(findGCD([2, 5, 6, 9, 10])); // 2
+console.log(findGCD([7, 5, 6, 8, 3])); // 1
+console.log(findGCD([3, 3])); // 3
 
 export {};

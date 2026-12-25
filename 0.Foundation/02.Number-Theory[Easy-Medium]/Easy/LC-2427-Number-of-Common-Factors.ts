@@ -14,14 +14,14 @@
    Any common factor can't be larger than the smaller number.
    So loop 1 to min(a,b) and count numbers that divide both.
    ============================================= */
-   
+
 function commonFactorsBrute(a: number, b: number): number {
-    let count = 0;
-    const limit = Math.min(a, b);
-    for (let i = 1; i <= limit; i++) {
-        if (a % i === 0 && b % i === 0) count++;
-    }
-    return count;
+  let count = 0;
+  const limit = Math.min(a, b);
+  for (let i = 1; i <= limit; i++) {
+    if (a % i === 0 && b % i === 0) count++;
+  }
+  return count;
 }
 
 /* =============================================
@@ -42,20 +42,20 @@ function commonFactorsBrute(a: number, b: number): number {
    So only loop up to sqrt(n).
    ============================================= */
 function commonFactors(a: number, b: number): number {
-    const g = gcd(a, b);
-    let count = 0;
-    for (let i = 1; i * i <= g; i++) {
-        if (g % i === 0) {
-            count++;                // i is a divisor
-            if (i !== g / i) count++; // g/i is also a divisor (avoid double counting when i*i === g)
-        }
+  const g = gcd(a, b);
+  let count = 0;
+  for (let i = 1; i * i <= g; i++) {
+    if (g % i === 0) {
+      count++; // i is a divisor
+      if (i !== g / i) count++; // g/i is also a divisor (avoid double counting when i*i === g)
     }
-    return count;
+  }
+  return count;
 }
 
 function gcd(a: number, b: number): number {
-    if (a === 0) return b;
-    return gcd(b % a, a);
+  if (a === 0) return b;
+  return gcd(b % a, a);
 }
 
 /* =============================================
@@ -78,11 +78,11 @@ function gcd(a: number, b: number): number {
 /* =============================================
    Test Cases
    ============================================= */
-console.log(commonFactors(12, 6));   // 4
-console.log(commonFactors(25, 30));  // 2
-console.log(commonFactors(1, 1));    // 1
+console.log(commonFactors(12, 6)); // 4
+console.log(commonFactors(25, 30)); // 2
+console.log(commonFactors(1, 1)); // 1
 
-console.log(commonFactorsBrute(12, 6));   // 4
-console.log(commonFactorsBrute(25, 30));  // 2
+console.log(commonFactorsBrute(12, 6)); // 4
+console.log(commonFactorsBrute(25, 30)); // 2
 
 export {};

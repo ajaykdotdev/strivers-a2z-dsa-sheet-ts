@@ -58,8 +58,6 @@ function countPrimesBrute(n: number): number {
   return count;
 }
 
-
-
 /*
  *
  * Approach 2: Sieve of Eratosthenes (Optimal)
@@ -93,7 +91,7 @@ function countPrimes(n: number): number {
   if (n < 2) return 0;
 
   const isComposite = new Uint8Array(n); // 0 = prime, 1 = composite
-  console.log(isComposite)
+  console.log(isComposite);
 
   for (let i = 2; i * i < n; i++) {
     if (isComposite[i] === 0) {
@@ -103,7 +101,7 @@ function countPrimes(n: number): number {
     }
   }
 
-  console.log('checking', isComposite)
+  console.log("checking", isComposite);
 
   let count = 0;
   for (let i = 2; i < n; i++) {
@@ -112,12 +110,10 @@ function countPrimes(n: number): number {
   return count;
 }
 
-
-
 // ============================================================
 // Testing
 // ============================================================
 
 const newPer = performance.now();
 console.log(countPrimes(30));
-console.log('optimal performance',  performance.now() - newPer);
+console.log("optimal performance", performance.now() - newPer);

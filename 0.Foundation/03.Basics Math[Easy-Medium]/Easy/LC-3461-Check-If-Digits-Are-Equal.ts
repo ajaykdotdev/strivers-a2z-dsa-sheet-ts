@@ -14,16 +14,16 @@
    Repeat until only 2 digits left, then compare them.
    ============================================= */
 function hasSameDigits(s: string): boolean {
-    if (s.length === 2) return s[0] === s[1];
-    return hasSameDigits(helper(s));
+  if (s.length === 2) return s[0] === s[1];
+  return hasSameDigits(helper(s));
 }
 
 function helper(nums: string): string {
-    const res: number[] = [];
-    for (let i = 0; i < nums.length - 1; i++) {
-        res.push((Number(nums[i]) + Number(nums[i + 1])) % 10);
-    }
-    return res.join('');
+  const res: number[] = [];
+  for (let i = 0; i < nums.length - 1; i++) {
+    res.push((Number(nums[i]) + Number(nums[i + 1])) % 10);
+  }
+  return res.join("");
 }
 
 // Dry run: "3902"
@@ -31,5 +31,5 @@ function helper(nums: string): string {
 // Step 2: (2+9)%10=1, (9+2)%10=1              -> "11"
 // Step 3: s[0]==='1' === s[1]==='1'            -> true
 
-console.log(hasSameDigits("3902"));  // true
+console.log(hasSameDigits("3902")); // true
 console.log(hasSameDigits("34789")); // false

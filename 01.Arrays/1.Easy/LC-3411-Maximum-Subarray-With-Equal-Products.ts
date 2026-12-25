@@ -23,38 +23,38 @@
    - Must compute iteratively: LCM(2,3)=6, then LCM(6,4)=12
    ============================================= */
 function maxLength(nums: number[]): number {
-    let finalRes = 0;
+  let finalRes = 0;
 
-    for (let i = 0; i < nums.length; i++) {
-        let gcdRes = 0;
-        let prodArr = 1;
-        let lcmArr = 1;
+  for (let i = 0; i < nums.length; i++) {
+    let gcdRes = 0;
+    let prodArr = 1;
+    let lcmArr = 1;
 
-        for (let j = i; j < nums.length; j++) {
-            gcdRes = gcd(gcdRes, nums[j]);
-            prodArr = prodArr * nums[j];
-            lcmArr = lcm(lcmArr, nums[j]);
+    for (let j = i; j < nums.length; j++) {
+      gcdRes = gcd(gcdRes, nums[j]);
+      prodArr = prodArr * nums[j];
+      lcmArr = lcm(lcmArr, nums[j]);
 
-            if (prodArr === lcmArr * gcdRes) {
-                finalRes = Math.max(finalRes, j - i + 1);
-            }
-        }
+      if (prodArr === lcmArr * gcdRes) {
+        finalRes = Math.max(finalRes, j - i + 1);
+      }
     }
+  }
 
-    return finalRes;
+  return finalRes;
 }
 
 function gcd(a: number, b: number): number {
-    if (a === 0) return b;
-    return gcd(b % a, a);
+  if (a === 0) return b;
+  return gcd(b % a, a);
 }
 
 function lcm(a: number, b: number): number {
-    return (a * b) / gcd(a, b);
+  return (a * b) / gcd(a, b);
 }
 
 console.log(maxLength([1, 2, 1, 2, 1, 1, 1])); // 5
-console.log(maxLength([2, 3, 4, 5, 6]));       // 3
+console.log(maxLength([2, 3, 4, 5, 6])); // 3
 console.log(maxLength([1, 2, 3, 1, 4, 5, 1])); // 5
 
 export {};

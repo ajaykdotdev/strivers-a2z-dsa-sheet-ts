@@ -86,7 +86,7 @@ function addDigits(num: number): number {
 }
 
 console.log(addDigitsRecursive(38)); // 2
-console.log(addDigitsRecursive(0));  // 0
+console.log(addDigitsRecursive(0)); // 0
 
-console.log(addDigits(38));          // 2
-console.log(addDigits(0));           // 0
+console.log(addDigits(38)); // 2
+console.log(addDigits(0)); // 0

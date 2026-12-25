@@ -87,9 +87,6 @@ function closestPrimesBrute(left: number, right: number): number[] {
   return ans;
 }
 
-
-
-
 /*
  * Approach 2: Sieve of Eratosthenes (Optimal)
  *
@@ -120,9 +117,10 @@ function closestPrimes(left: number, right: number): number[] {
   isComposite[0] = 1;
   isComposite[1] = 1;
 
-  for (let i = 2; i * i <= right; i++) { // O(right)
+  for (let i = 2; i * i <= right; i++) {
+    // O(right)
     if (isComposite[i] === 0) {
-      for (let j = i * i; j <= right; j += i) { 
+      for (let j = i * i; j <= right; j += i) {
         isComposite[j] = 1;
       }
     }
@@ -151,9 +149,9 @@ function closestPrimes(left: number, right: number): number[] {
 // Testing
 // ============================================================
 console.log(closestPrimesBrute(10, 19)); // [11, 13]
-console.log(closestPrimesBrute(4, 6));   // [-1, -1]
-console.log(closestPrimesBrute(2, 3));   // [2, 3]
+console.log(closestPrimesBrute(4, 6)); // [-1, -1]
+console.log(closestPrimesBrute(2, 3)); // [2, 3]
 
 console.log(closestPrimes(10, 19)); // [11, 13]
-console.log(closestPrimes(4, 6));   // [-1, -1]
-console.log(closestPrimes(2, 3));   // [2, 3]
+console.log(closestPrimes(4, 6)); // [-1, -1]
+console.log(closestPrimes(2, 3)); // [2, 3]

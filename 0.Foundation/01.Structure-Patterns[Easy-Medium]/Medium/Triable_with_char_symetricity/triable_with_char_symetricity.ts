@@ -26,32 +26,32 @@ function generatePyramid(rows) {
 generatePyramid(8)
 
 */
-let n = 26
-let res = ''
+const n = 26;
+let res = "";
 
 for (let i = 1; i <= n; i++) {
   // Adding leading spaces
   for (let j = 1; j <= n - i; j++) {
-    res += ' '
+    res += " ";
   }
 
   // Printing leading characters (left side of the pyramid)
   for (let k = 1; k < i; k++) {
-    res += String.fromCharCode(64 + k)
+    res += String.fromCharCode(64 + k);
   }
 
   // Printing middle character (the peak of the pyramid)
-  res += String.fromCharCode(64 + i)
+  res += String.fromCharCode(64 + i);
 
   // Printing trailing characters (right side of the pyramid)
   for (let l = i - 1; l >= 1; l--) {
-    res += String.fromCharCode(64 + l)
+    res += String.fromCharCode(64 + l);
   }
 
   // Move to the next line
-  res += '\n'
+  res += "\n";
 }
 
-console.log(res)
+console.log(res);
 
-export { }
+export {};

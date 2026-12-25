@@ -142,9 +142,9 @@ function kthFactor(n: number, k: number): number {
 // Testing
 // ============================================================
 console.log(kthFactorBruteForce(12, 3)); // 3
-console.log(kthFactorBruteForce(7, 2));  // 7
-console.log(kthFactorBruteForce(4, 4));  // -1
+console.log(kthFactorBruteForce(7, 2)); // 7
+console.log(kthFactorBruteForce(4, 4)); // -1
 
 console.log(kthFactor(12, 3)); // 3
-console.log(kthFactor(7, 2));  // 7
-console.log(kthFactor(4, 4));  // -1
+console.log(kthFactor(7, 2)); // 7
+console.log(kthFactor(4, 4)); // -1

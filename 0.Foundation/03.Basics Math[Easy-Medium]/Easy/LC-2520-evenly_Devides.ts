@@ -10,8 +10,8 @@ function countDigits(num: number): number {
   let tempNum = num;
 
   while (tempNum > 0) {
-    let d = tempNum % 10;
-    console.log('digit', d);
+    const d = tempNum % 10;
+    console.log("digit", d);
 
     // Prevent division by zero
     if (d !== 0 && num % d === 0) {
@@ -24,6 +24,4 @@ function countDigits(num: number): number {
   return count;
 }
 
-
-console.log(countDigits(20))
-
+console.log(countDigits(20));

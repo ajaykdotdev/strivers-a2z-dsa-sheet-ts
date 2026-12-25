@@ -31,28 +31,28 @@
 */
 
 function gcd(a: number, b: number): number {
-    if (b === 0) return a;
-    return gcd(b, a % b);
+  if (b === 0) return a;
+  return gcd(b, a % b);
 }
 
 function hasGroupsSizeX(deck: number[]): boolean {
-    const map = new Map<number, number>();
-    for (const d of deck) {
-        map.set(d, (map.get(d) || 0) + 1);
-    }
+  const map = new Map<number, number>();
+  for (const d of deck) {
+    map.set(d, (map.get(d) || 0) + 1);
+  }
 
-    let result = 0;
-    for (const count of map.values()) {
-        result = gcd(result, count);
-    }
+  let result = 0;
+  for (const count of map.values()) {
+    result = gcd(result, count);
+  }
 
-    return result >= 2;
+  return result >= 2;
 }
 
-console.log(hasGroupsSizeX([1, 2, 3, 4, 4, 3, 2, 1]));       // true
-console.log(hasGroupsSizeX([1, 1, 1, 2, 2, 2, 3, 3]));       // false
+console.log(hasGroupsSizeX([1, 2, 3, 4, 4, 3, 2, 1])); // true
+console.log(hasGroupsSizeX([1, 1, 1, 2, 2, 2, 3, 3])); // false
 console.log(hasGroupsSizeX([1, 1, 1, 1, 2, 2, 2, 2, 2, 2])); // true
-console.log(hasGroupsSizeX([1]));                               // false
-console.log(hasGroupsSizeX([1, 1]));                            // true
+console.log(hasGroupsSizeX([1])); // false
+console.log(hasGroupsSizeX([1, 1])); // true
 
 export {};

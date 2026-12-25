@@ -3,11 +3,11 @@
 const decimalToBinary = (n: number): string => {
   let integerPart = Math.floor(n);
   let fractionalPart = n - integerPart;
-  let res = '';
+  let res = "";
 
   // Convert integer part to binary
   if (integerPart === 0) {
-    res = '0';
+    res = "0";
   } else {
     while (integerPart > 0) {
       res = (integerPart % 2) + res;
@@ -17,7 +17,7 @@ const decimalToBinary = (n: number): string => {
 
   // Convert fractional part to binary
   if (fractionalPart > 0) {
-    res += '.';
+    res += ".";
     let i = 0;
     while (fractionalPart > 0 && i < 32) {
       fractionalPart *= 2;
@@ -30,5 +30,5 @@ const decimalToBinary = (n: number): string => {
   return res;
 };
 
-console.log(decimalToBinary(10));     // "10111101110011"
-console.log(decimalToBinary(0.625));    // "1010.101"
+console.log(decimalToBinary(10)); // "10111101110011"
+console.log(decimalToBinary(0.625)); // "1010.101"

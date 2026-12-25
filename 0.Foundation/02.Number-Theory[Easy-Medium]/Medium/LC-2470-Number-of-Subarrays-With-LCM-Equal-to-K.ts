@@ -203,27 +203,27 @@ function subarrayLCM(nums: number[], k: number): number {
 // ============================================================
 console.log("=== Example 1: nums = [3,6,2,7,1], k = 6 ===");
 console.log("Brute Force:    ", subarrayLCMBrute([3, 6, 2, 7, 1], 6)); // Expected: 4
-console.log("Optimized:      ", subarrayLCM([3, 6, 2, 7, 1], 6));     // Expected: 4
+console.log("Optimized:      ", subarrayLCM([3, 6, 2, 7, 1], 6)); // Expected: 4
 
 console.log("\n=== Example 2: nums = [3], k = 2 ===");
-console.log("Brute Force:    ", subarrayLCMBrute([3], 2));               // Expected: 0
-console.log("Optimized:      ", subarrayLCM([3], 2));                   // Expected: 0
+console.log("Brute Force:    ", subarrayLCMBrute([3], 2)); // Expected: 0
+console.log("Optimized:      ", subarrayLCM([3], 2)); // Expected: 0
 
 console.log("\n=== Edge Case: Single element matching ===");
-console.log("Brute Force:    ", subarrayLCMBrute([5], 5));              // Expected: 1
-console.log("Optimized:      ", subarrayLCM([5], 5));                  // Expected: 1
+console.log("Brute Force:    ", subarrayLCMBrute([5], 5)); // Expected: 1
+console.log("Optimized:      ", subarrayLCM([5], 5)); // Expected: 1
 
 console.log("\n=== Edge Case: Multiple matches ===");
-console.log("Brute Force:    ", subarrayLCMBrute([2, 3, 6], 6));       // Expected: 3 ([6], [3,6], [2,3,6])
-console.log("Optimized:      ", subarrayLCM([2, 3, 6], 6));            // Expected: 3
+console.log("Brute Force:    ", subarrayLCMBrute([2, 3, 6], 6)); // Expected: 3 ([6], [3,6], [2,3,6])
+console.log("Optimized:      ", subarrayLCM([2, 3, 6], 6)); // Expected: 3
 
 console.log("\n=== Edge Case: No match ===");
-console.log("Brute Force:    ", subarrayLCMBrute([2, 4, 8], 5));       // Expected: 0
-console.log("Optimized:      ", subarrayLCM([2, 4, 8], 5));            // Expected: 0
+console.log("Brute Force:    ", subarrayLCMBrute([2, 4, 8], 5)); // Expected: 0
+console.log("Optimized:      ", subarrayLCM([2, 4, 8], 5)); // Expected: 0
 
 console.log("\n=== Edge Case: Element doesn't divide k ===");
-console.log("Brute Force:    ", subarrayLCMBrute([5, 10, 7], 10));     // Expected: 1 ([10])
-console.log("Optimized:      ", subarrayLCM([5, 10, 7], 10));          // Expected: 1
+console.log("Brute Force:    ", subarrayLCMBrute([5, 10, 7], 10)); // Expected: 1 ([10])
+console.log("Optimized:      ", subarrayLCM([5, 10, 7], 10)); // Expected: 1
 
 console.log("\n=== Performance trace for [3,6,2,7,1], k=6 ===");
 console.log("Starting position 0:");

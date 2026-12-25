@@ -35,25 +35,20 @@ function secondLargestDistinct(numbers: number[], size: number): number {
     if (currentElement > largestElement) {
       secondLargestElement = largestElement;
       largestElement = currentElement;
-    } else if (
-      currentElement < largestElement &&
-      currentElement > secondLargestElement
-    ) {
+    } else if (currentElement < largestElement && currentElement > secondLargestElement) {
       secondLargestElement = currentElement;
     }
   }
 
-  return secondLargestElement === Number.NEGATIVE_INFINITY
-    ? -1
-    : secondLargestElement;
+  return secondLargestElement === Number.NEGATIVE_INFINITY ? -1 : secondLargestElement;
 }
 
-const arr: number[] = [-1, -3, -4, -2, -3, -2, -2, -2, -2]
-const result = secondLargestDistinct(arr, arr.length)
+const arr: number[] = [-1, -3, -4, -2, -3, -2, -2, -2, -2];
+const result = secondLargestDistinct(arr, arr.length);
 
-console.log(result)
+console.log(result);
 
 // TIME COMPLEXITY = O(N)
 // SPACE COMPLEXITY = O(1)
 
-export { }
+export {};

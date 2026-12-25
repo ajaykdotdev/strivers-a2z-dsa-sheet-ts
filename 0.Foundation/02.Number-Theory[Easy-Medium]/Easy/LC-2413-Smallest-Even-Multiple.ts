@@ -15,8 +15,8 @@
    If n is odd  -> multiply by 2 to make it even -> return n * 2
    ============================================= */
 function smallestEvenMultiple(n: number): number {
-    if (n % 2 === 0) return n;
-    return n * 2;
+  if (n % 2 === 0) return n;
+  return n * 2;
 }
 
 /* =============================================
@@ -33,21 +33,21 @@ function smallestEvenMultiple(n: number): number {
    Same result, but uses math instead of if/else
    ============================================= */
 function smallestEvenMultipleLCM(n: number): number {
-    return (n * 2) / gcd(n, 2);
+  return (n * 2) / gcd(n, 2);
 }
 
 function gcd(a: number, b: number): number {
-    if (a === 0) return b;
-    return gcd(b % a, a);
+  if (a === 0) return b;
+  return gcd(b % a, a);
 }
 
 /* =============================================
    Test Cases
    ============================================= */
-console.log(smallestEvenMultiple(5));    // 10
-console.log(smallestEvenMultiple(6));    // 6
-console.log(smallestEvenMultiple(1));    // 2
-console.log(smallestEvenMultiple(2));    // 2
+console.log(smallestEvenMultiple(5)); // 10
+console.log(smallestEvenMultiple(6)); // 6
+console.log(smallestEvenMultiple(1)); // 2
+console.log(smallestEvenMultiple(2)); // 2
 
 console.log(smallestEvenMultipleLCM(5)); // 10
 console.log(smallestEvenMultipleLCM(6)); // 6

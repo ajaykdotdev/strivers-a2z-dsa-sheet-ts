@@ -10,12 +10,12 @@
    SC: O(1)
    ============================================= */
 function isThreeBruteForce(n: number): boolean {
-    let count = 0;
-    for (let i = 1; i <= n; i++) {
-        if (n % i === 0) count++;
-        if (count > 3) return false;
-    }
-    return count === 3;
+  let count = 0;
+  for (let i = 1; i <= n; i++) {
+    if (n % i === 0) count++;
+    if (count > 3) return false;
+  }
+  return count === 3;
 }
 
 /* =============================================
@@ -36,20 +36,20 @@ function isThreeBruteForce(n: number): boolean {
    n=6  -> sqrt=2.44, not perfect square    -> false
    ============================================= */
 function isThree(n: number): boolean {
-    const sqrt = Math.sqrt(n);
-    const isPerfectSquare = sqrt === Math.floor(sqrt);
+  const sqrt = Math.sqrt(n);
+  const isPerfectSquare = sqrt === Math.floor(sqrt);
 
-    if (!isPerfectSquare) return false;
+  if (!isPerfectSquare) return false;
 
-    return isPrime(sqrt);
+  return isPrime(sqrt);
 }
 
 function isPrime(n: number): boolean {
-    if (n < 2) return false;
-    for (let i = 2; i * i <= n; i++) {
-        if (n % i === 0) return false;
-    }
-    return true;
+  if (n < 2) return false;
+  for (let i = 2; i * i <= n; i++) {
+    if (n % i === 0) return false;
+  }
+  return true;
 }
 
 /* =============================================
@@ -61,22 +61,22 @@ let failed = 0;
 const threeResults: number[] = [];
 
 for (let n = 1; n <= 10000; n++) {
-    const optimized = isThree(n);
-    const brute = isThreeBruteForce(n);
+  const optimized = isThree(n);
+  const brute = isThreeBruteForce(n);
 
-    if (optimized !== brute) {
-        console.log(`FAIL at n=${n} | isThree=${optimized} | bruteForce=${brute}`);
-        failed++;
-    } else {
-        passed++;
-    }
+  if (optimized !== brute) {
+    console.log(`FAIL at n=${n} | isThree=${optimized} | bruteForce=${brute}`);
+    failed++;
+  } else {
+    passed++;
+  }
 
-    if (optimized) threeResults.push(n);
+  if (optimized) threeResults.push(n);
 }
 
 console.log(`\n--- Test Results (1 to 10000) ---`);
 console.log(`Passed: ${passed} | Failed: ${failed}`);
 console.log(`\nNumbers with exactly 3 divisors (${threeResults.length} total):`);
-console.log(threeResults.map(n => `${Math.sqrt(n)}^2 = ${n}`).join(', '));
+console.log(threeResults.map((n) => `${Math.sqrt(n)}^2 = ${n}`).join(", "));
 
 export {};

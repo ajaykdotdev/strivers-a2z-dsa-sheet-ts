@@ -108,10 +108,10 @@ function triangularSumWithNewArray(nums: number[]): number {
 
 // --- Test Cases ---
 console.log(triangularSum([1, 2, 3, 4, 5])); // Expected: 8
-console.log(triangularSum([5]));               // Expected: 5
-console.log(triangularSum([0, 0, 0]));         // Expected: 0
-console.log(triangularSum([9, 9]));            // Expected: 8  → (9+9)%10 = 18%10 = 8
+console.log(triangularSum([5])); // Expected: 5
+console.log(triangularSum([0, 0, 0])); // Expected: 0
+console.log(triangularSum([9, 9])); // Expected: 8  → (9+9)%10 = 18%10 = 8
 
 console.log("--- Approach 2 ---");
 console.log(triangularSumWithNewArray([1, 2, 3, 4, 5])); // Expected: 8
-console.log(triangularSumWithNewArray([5]));               // Expected: 5
+console.log(triangularSumWithNewArray([5])); // Expected: 5

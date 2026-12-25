@@ -16,22 +16,22 @@
    3. Return true if ANY frequency is prime, false otherwise
    ============================================= */
 function checkPrimeFrequency(nums: number[]): boolean {
-    const map = new Map<number, number>();
-    nums.forEach((val) => {
-        map.set(val, (map.get(val) || 0) + 1);
-    });
-    for (const freq of map.values()) {
-        if (isPrime(freq)) return true;
-    }
-    return false;
+  const map = new Map<number, number>();
+  nums.forEach((val) => {
+    map.set(val, (map.get(val) || 0) + 1);
+  });
+  for (const freq of map.values()) {
+    if (isPrime(freq)) return true;
+  }
+  return false;
 }
 
 function isPrime(n: number): boolean {
-    if (n < 2) return false;
-    for (let i = 2; i * i <= n; i++) {
-        if (n % i === 0) return false;
-    }
-    return true;
+  if (n < 2) return false;
+  for (let i = 2; i * i <= n; i++) {
+    if (n % i === 0) return false;
+  }
+  return true;
 }
 
 // Dry run: [1,2,3,4,5,4]
@@ -41,8 +41,8 @@ function isPrime(n: number): boolean {
 // freq=1 -> false
 // freq=2 -> isPrime(2)=true -> return true
 
-console.log(checkPrimeFrequency([1,2,3,4,5,4])); // true
-console.log(checkPrimeFrequency([1,2,3,4,5]));    // false
-console.log(checkPrimeFrequency([2,2,2,4,4]));    // true
+console.log(checkPrimeFrequency([1, 2, 3, 4, 5, 4])); // true
+console.log(checkPrimeFrequency([1, 2, 3, 4, 5])); // false
+console.log(checkPrimeFrequency([2, 2, 2, 4, 4])); // true
 
 export {};
