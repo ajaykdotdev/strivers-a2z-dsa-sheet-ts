@@ -3,9 +3,24 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "cli": "./cli"
+    "cli": "./cli",
+    "dev": "ts-node Test/app.ts",
+    "debug": "node --inspect-brk node_modules/ts-node/dist/index.js Test/app.ts",
+    "build": "tsc",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "devDependencies": {
-    "typescript": "^5.5.3"
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^20.12.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.3",
+    "typescript-eslint": "^8.76.0"
   }
 }

@@ -1,0 +1,7 @@
+node_modules
+dist
+.ts-build
+package-lock.json
+*.cpp
+.claude
+.vscode
